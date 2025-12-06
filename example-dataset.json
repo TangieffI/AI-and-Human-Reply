@@ -1,0 +1,19 @@
+[
+  {
+    "post": "What are the best practices for learning a new programming language?",
+    "reply": "I'd recommend starting with the fundamentals - syntax, data types, and control structures. Then practice with small projects and gradually build complexity.",
+    "isAI": 0
+  },
+  {
+    "post": "Can someone explain quantum computing in simple terms?",
+    "reply": "Quantum computing leverages quantum mechanical phenomena like superposition and entanglement to perform computations. Unlike classical bits that are either 0 or 1, quantum bits (qubits) can exist in multiple states simultaneously.",
+    "isAI": 1
+  },
+  {
+    "post": "What's your favorite weekend activity?",
+    "reply": "I love hiking! There's something so refreshing about being out in nature, especially early in the morning when it's quiet and peaceful.",
+    "isAI": 0
+  }
+]
+
+
